@@ -29,17 +29,28 @@ export const BALL = {
   damping: 0.1,
   /** Bounciness against walls (0 = dead stop, 1 = perfect bounce). */
   restitution: 0.75,
-  /** Speed kicked into the ball is the player's speed times this factor. */
-  kickTransfer: 1.4,
   /** Below this speed the ball is snapped to rest, avoiding endless drift. */
   sleepSpeed: 4,
+  /** A kick travels this fraction of the field width (randomized in range). */
+  kickDistMin: 0.2,
+  kickDistMax: 0.3,
+} as const;
+
+export const CPU = {
+  radius: 16,
+  accel: 2200,
+  maxSpeed: 260, // slightly slower than player so it's beatable
+  damping: 0.0008,
 } as const;
 
 export const COLORS = {
   lines: "rgba(255, 255, 255, 0.7)",
   player: "#e63946",
   playerOutline: "#9d1f2b",
+  cpu: "#457b9d",
+  cpuOutline: "#1d3557",
   ball: "#f1faee",
   ballOutline: "#1d3557",
   goal: "rgba(255, 255, 255, 0.15)",
+  control: "#ffd166", // ring around the human-controlled player
 } as const;
