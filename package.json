@@ -1,0 +1,17 @@
+{
+  "name": "soccer-game",
+  "version": "0.1.0",
+  "description": "A 2D soccer game built with TypeScript and HTML5 Canvas",
+  "type": "module",
+  "packageManager": "pnpm@9.15.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4",
+    "vite": "^5.4.2"
+  }
+}

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2D Soccer</title>
+    <style>
+      :root { color-scheme: dark; }
+      html, body {
+        margin: 0;
+        height: 100%;
+        background: #0b132b;
+        display: grid;
+        place-items: center;
+        font-family: system-ui, sans-serif;
+        color: #e0e1dd;
+      }
+      #game {
+        background: #1c7c33;
+        border-radius: 8px;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+        /* Crisp pixels when scaled; remove if you prefer smoothing. */
+        image-rendering: auto;
+        touch-action: none;
+      }
+      .hint {
+        position: fixed;
+        bottom: 12px;
+        font-size: 13px;
+        opacity: 0.7;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+    <div class="hint">Move: WASD / Arrow keys &nbsp;·&nbsp; Push the ball into the goals</div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
